@@ -1,0 +1,39 @@
+# Environment & secrets (keep .env.example tracked)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies & build outputs
+backend/vendor/
+backend/node_modules/
+backend/public/build/
+backend/public/hot
+backend/public/storage
+backend/.phpunit.cache/
+backend/.phpunit.result.cache
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Local runtime files, uploaded private CVs & SQLite databases
+backend/storage/app/private/cvs/
+backend/storage/logs/*.log
+backend/storage/*.key
+backend/database/*.sqlite
+backend/database/*.sqlite-*
+
+# Local planning notes & scratch files
+context.md
+sample_cv_ats_text.pdf
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.swp
